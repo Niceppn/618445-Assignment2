@@ -1,5 +1,6 @@
 product_list ={}
 
+
 def add_product(product_list):
     product_name = input ("Enter product name: ")
     product_quantity = input ("Enter product quantity: ")

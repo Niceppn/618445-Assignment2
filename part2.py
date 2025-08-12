@@ -3,7 +3,6 @@ class Product:
         self.name = name
         self.quantity = quantity
         
-        
 class Store:
     def __init__(self):
         self.__products = []

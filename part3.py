@@ -19,6 +19,7 @@ class OnlineShop:
         self.products = []  
     
     
+    
     def addItemsToCart(self, customer, product, quantity):
         item = {
             'product': product,
